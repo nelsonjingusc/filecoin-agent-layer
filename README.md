@@ -1,3 +1,6 @@
+This project is actively developed and will continue to evolve with full Filecoin storage integration and additional settlement capabilities.
+
+
 # Filecoin Agent Layer
 
 A multi-chain agent payment layer using Filecoin for verifiable audit trails.
