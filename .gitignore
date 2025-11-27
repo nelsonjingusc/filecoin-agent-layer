@@ -1,0 +1,43 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# PyCharm
+.idea/
+
+# VS Code
+.vscode/
+
+# Environment variables
+.env
+.env.local
+
+# macOS
+.DS_Store
+
+# Application data
+data/filecoin/
+data/settlements/
+
+# Logs
+*.log
+
+# pytest cache
+.pytest_cache/
+
+# mypy
+.mypy_cache/
